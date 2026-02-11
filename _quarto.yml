@@ -1,0 +1,22 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Repositório de Indicadores"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Início
+      - href: indicadores/index.qmd
+        text: Indicadores
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    code-fold: true
+    page-layout: full
+
+execute:
+  freeze: auto

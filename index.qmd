@@ -1,0 +1,15 @@
+---
+title: "Repositório de Indicadores"
+subtitle: "Site em Quarto publicado no GitHub Pages"
+---
+
+Este site reúne relatórios e indicadores (Python/R/SQL) em um único lugar.
+
+## Como usar
+
+- Navegue em **Indicadores** para ver a lista completa.
+- Cada indicador pode ter: resumo executivo, metodologia, gráficos e tabelas.
+
+::: {.callout-note}
+Dica: este repositório foi estruturado para publicar pelo **GitHub Pages** a partir da pasta `docs/`.
+:::

@@ -1,0 +1,13 @@
+---
+title: "Indicadores"
+---
+
+Abaixo estão os indicadores disponíveis neste repositório.
+
+## Lista
+
+### 1) Lista de Espécies Ameaçadas (MMA, 2020)
+- Fonte: dados públicos do MMA (dataset de espécies ameaçadas, ano 2020).
+- Tipo: análise exploratória (EDA) em Python.
+
+➡️ Abra o relatório: [Espécies Ameaçadas 2020](especies-ameacadas-2020.ipynb)
